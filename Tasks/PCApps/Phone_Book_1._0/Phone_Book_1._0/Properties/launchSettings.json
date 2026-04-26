@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Phone_Book_1._0 (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Phone_Book_1._0 (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

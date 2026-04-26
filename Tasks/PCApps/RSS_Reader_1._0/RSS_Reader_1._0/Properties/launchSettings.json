@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "RSS_Reader_1._0 (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "RSS_Reader_1._0 (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

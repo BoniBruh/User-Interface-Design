@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Clicker_Mania_3._0.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <!-- Clicker Mania 3.0 -->
+    <StackLayout Padding="20">
+
+        <Label Text="Clicker Mania 3.0"
+               FontSize="Large" />
+
+        <Label Text="Timer" />
+        <Entry x:Name="Timer"
+               Text="0"
+               Keyboard="Numeric"
+               IsReadOnly="True" />
+
+        <Label Text="Clicks" />
+        <Entry x:Name="Clicks"
+               Text="0"
+               Keyboard="Numeric"
+               IsReadOnly="True" />
+
+        <Label Text="Clicks Per Minute" />
+        <Entry x:Name="CPM"
+               Text="0"
+               Keyboard="Numeric"
+               IsReadOnly="True" />
+
+        <Button Text="Click"
+                Clicked="OnButtonClicked" />
+
+    </StackLayout>
+</ContentPage>

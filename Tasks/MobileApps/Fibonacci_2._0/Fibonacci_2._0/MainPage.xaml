@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Fibonacci_2._0.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <!-- User Interface (UI): Fibonacci 2.0 -->
+    <StackLayout Padding="20">
+
+        <!-- Title -->
+        <Label Text="Fibonacci 2.0" FontSize="Large" />
+
+        <!-- Limit -->
+        <Label Text="Limit" />
+        <Entry x:Name="boxLimit"
+               Keyboard="Numeric"
+               Text="1000" />
+
+        <Button Text="Generate"
+                Clicked="OnButtonClicked" />
+
+        <!-- Numbers -->
+        <ListView x:Name="boxNumbers">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <!-- Всеки елемент е просто число -->
+                    <TextCell Text="{Binding .}" />
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+    </StackLayout>
+</ContentPage>

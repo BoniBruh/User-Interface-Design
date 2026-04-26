@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="WeatherMauiApp.MainPage"
+    BackgroundColor="#2560a0"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Прогноза за времето">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+
+
+            <Label Text="Въведи град:"
+                   FontSize="22"
+                   TextColor="White"
+                   FontAttributes="Bold" />
+
+            <Entry Placeholder="напр. Sofia"
+                   TextColor="White"
+                   Text="{Binding City}" />
+
+            <Button Text="Виж времето"
+                    Command="{Binding LoadWeatherCommand}"
+                    BackgroundColor="#1b4471"
+                    TextColor="White"
+                    CornerRadius="12"
+                    HeightRequest="44" />
+
+            <ActivityIndicator IsRunning="{Binding IsBusy}"
+                               IsVisible="{Binding IsBusy}"
+                               Color="White" />
+
+            <Label Text="{Binding ErrorMessage}"
+                   TextColor="Red" />
+
+
+            <Grid IsVisible="{Binding HasWeather}"
+                  RowDefinitions="Auto,Auto"
+                  RowSpacing="12">
+
+
+                <Frame Grid.Row="0"
+                       Padding="0"
+                       CornerRadius="12"
+                       HasShadow="True"
+                       BackgroundColor="White">
+
+                    <Grid>
+
+                        <Image Source="{Binding CityBackgroundUrl}"
+                               Aspect="AspectFill"
+                               HeightRequest="220"
+                               HorizontalOptions="FillAndExpand"
+                               VerticalOptions="FillAndExpand" />
+
+                    </Grid>
+                </Frame>
+
+
+                <Frame Grid.Row="1"
+                       Padding="15"
+                       CornerRadius="12"
+                       HasShadow="True"
+                       BackgroundColor="White">
+
+                    <VerticalStackLayout Spacing="8">
+
+                        <Label Text="{Binding Weather.City}"
+                               FontSize="20"
+                               FontAttributes="Bold" />
+
+                        <Label Text="{Binding Weather.Temperature, StringFormat='Температура: {0:F1} °C'}" />
+
+                        <Label Text="{Binding Weather.Description}" />
+
+                        <Image Source="{Binding Weather.IconUrl}"
+                               HeightRequest="80"
+                               WidthRequest="80"
+                               HorizontalOptions="Center" />
+
+                    </VerticalStackLayout>
+                </Frame>
+
+            </Grid>
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

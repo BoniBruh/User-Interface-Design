@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Fibonacci_1._0 (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Fibonacci_1._0 (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

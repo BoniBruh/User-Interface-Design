@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Suma_1_0 (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Suma_1_0 (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

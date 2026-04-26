@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "HTML_Downloader_1._0 (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "HTML_Downloader_1._0 (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

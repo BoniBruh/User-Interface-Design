@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Clicker_Mania_2._0 (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Clicker_Mania_2._0 (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

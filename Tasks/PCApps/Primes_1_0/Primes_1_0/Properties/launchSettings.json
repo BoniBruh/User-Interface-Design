@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Primes_1_0 (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Primes_1_0 (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
